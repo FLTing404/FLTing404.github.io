@@ -128,7 +128,7 @@
   <!-- Same navbar as main page -->
   <nav class="navbar">
     <a href="../index.html" class="nav-logo">FLT</a>
-    <a href="../cats/index.html" class="nav-link active" style="color: var(--accent);" data-en="My Cats" data-zh="我的猫">My Cats</a>
+    <a href="../cats/index.html" class="nav-link active" aria-current="page" style="color: var(--accent);" data-en="My Cats" data-zh="我的猫">My Cats</a>
     <button class="lang-toggle" id="langToggle">中文</button>
   </nav>
 
@@ -137,12 +137,18 @@
     <aside class="sidebar">
       <div class="cat-sidebar-profiles">
         <div class="profile-card">
-          <img src="img/million.jpg" alt="Million" class="cat-avatar" />
+          <picture>
+            <source type="image/webp" srcset="preview/million.webp" />
+            <img src="img/million.jpg" alt="Million" class="cat-avatar" />
+          </picture>
           <h3>Million <span class="cat-name-zh">方百万</span></h3>
           <p data-en="The millionaire" data-zh="百万富翁本猫">The millionaire</p>
         </div>
         <div class="profile-card">
-          <img src="img/zeyi.jpg" alt="Zeyi" class="cat-avatar" />
+          <picture>
+            <source type="image/webp" srcset="preview/zeyi.webp" />
+            <img src="img/zeyi.jpg" alt="Zeyi" class="cat-avatar" />
+          </picture>
           <h3>Zeyi <span class="cat-name-zh">白泽一</span></h3>
           <p data-en="The mysterious one" data-zh="神秘猫猫">The mysterious one</p>
         </div>
@@ -161,30 +167,102 @@
         <h2 data-en="Gallery" data-zh="相册">Gallery</h2>
         <div class="divider"></div>
         <div class="gallery-grid">
-          <div class="gallery-item"><img src="img/IMG_20260624_103959.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20260611_222107.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20260424_193122.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20260307_161602.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20260122_000427.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20251207_171119.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20251130_164047.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20250929_234349.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20250827_085311.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20250625_194617.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20250621_080327.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20250524_202549.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20250504_135542.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20250418_084827_1.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20250301_235914.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20250222_155622.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20250126_030309.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20241212_201108.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20241206_173803.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20241002_091248.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20240810_201048.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20240601_160746.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20240601_160210.jpg" alt="cat" /></div>
-          <div class="gallery-item"><img src="img/IMG_20240317_110610_2.jpg" alt="cat" /></div>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20260624_103959.webp" />
+            <img src="img/IMG_20260624_103959.jpg" alt="Million lying on the tiles with front paws tucked in" data-en="Million lying on the tiles with front paws tucked in" data-zh="方百万仰躺在地砖上，前爪收在胸前" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20260611_222107.webp" />
+            <img src="img/IMG_20260611_222107.jpg" alt="Million resting on a scratching board with one paw dangling" data-en="Million resting on a scratching board with one paw dangling" data-zh="方百万趴在猫抓板上，垂下一只爪子" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20260424_193122.webp" />
+            <img src="img/IMG_20260424_193122.jpg" alt="Zeyi resting on the rim of an orange box" data-en="Zeyi resting on the rim of an orange box" data-zh="白泽一把下巴搁在橙色纸箱边上" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20260307_161602.webp" />
+            <img src="img/IMG_20260307_161602.jpg" alt="Zeyi yawning on a dark blanket" data-en="Zeyi yawning on a dark blanket" data-zh="白泽一趴在深色毯子上打哈欠" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20260122_000427.webp" />
+            <img src="img/IMG_20260122_000427.jpg" alt="Zeyi sleeping with face nestled in Million’s fur" data-en="Zeyi sleeping with face nestled in Million’s fur" data-zh="白泽一把脸埋在方百万的毛里睡觉" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20251207_171119.webp" />
+            <img src="img/IMG_20251207_171119.jpg" alt="Million napping on a lap" data-en="Million napping on a lap" data-zh="方百万趴在膝头打盹" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20251130_164047.webp" />
+            <img src="img/IMG_20251130_164047.jpg" alt="Zeyi looking up from someone’s arms" data-en="Zeyi looking up from someone’s arms" data-zh="白泽一被抱在怀里，抬头望向镜头" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20250929_234349.webp" />
+            <img src="img/IMG_20250929_234349.jpg" alt="Million curled up beside a yellow cushion" data-en="Million curled up beside a yellow cushion" data-zh="方百万蜷在黄色靠垫旁边" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20250827_085311.webp" />
+            <img src="img/IMG_20250827_085311.jpg" alt="Zeyi stretched out on a light blanket" data-en="Zeyi stretched out on a light blanket" data-zh="白泽一舒展四肢躺在浅色毯子上" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20250625_194617.webp" />
+            <img src="img/IMG_20250625_194617.jpg" alt="Million sitting upright with white paws together" data-en="Million sitting upright with white paws together" data-zh="方百万端坐着，两只白爪并在一起" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20250621_080327.webp" />
+            <img src="img/IMG_20250621_080327.jpg" alt="Zeyi peeking around a doorway" data-en="Zeyi peeking around a doorway" data-zh="白泽一从门口探出头来" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20250524_202549.webp" />
+            <img src="img/IMG_20250524_202549.jpg" alt="Close-up of Million’s eyes and whiskers" data-en="Close-up of Million’s eyes and whiskers" data-zh="方百万的眼睛和胡须特写" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20250504_135542.webp" />
+            <img src="img/IMG_20250504_135542.jpg" alt="Zeyi curled into a ball with a paw over the eyes" data-en="Zeyi curled into a ball with a paw over the eyes" data-zh="白泽一蜷成一团，用爪子遮住眼睛" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20250418_084827_1.webp" />
+            <img src="img/IMG_20250418_084827_1.jpg" alt="Zeyi draped over the back of a sofa" data-en="Zeyi draped over the back of a sofa" data-zh="白泽一趴在沙发靠背上" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20250301_235914.webp" />
+            <img src="img/IMG_20250301_235914.jpg" alt="Zeyi peering out from between the curtains" data-en="Zeyi peering out from between the curtains" data-zh="白泽一从窗帘之间探头张望" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20250222_155622.webp" />
+            <img src="img/IMG_20250222_155622.jpg" alt="Zeyi inside a cardboard box with Million sitting nearby" data-en="Zeyi inside a cardboard box with Million sitting nearby" data-zh="白泽一躲在纸箱里，方百万坐在旁边" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20250126_030309.webp" />
+            <img src="img/IMG_20250126_030309.jpg" alt="Million and Zeyi curled up together on a green blanket" data-en="Million and Zeyi curled up together on a green blanket" data-zh="方百万和白泽一在绿色毯子上依偎成一团" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20241212_201108.webp" />
+            <img src="img/IMG_20241212_201108.jpg" alt="Zeyi crouching low on a rug" data-en="Zeyi crouching low on a rug" data-zh="白泽一压低身子趴在地垫上" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20241206_173803.webp" />
+            <img src="img/IMG_20241206_173803.jpg" alt="Million and Zeyi asleep with their heads together" data-en="Million and Zeyi asleep with their heads together" data-zh="方百万和白泽一头靠着头睡觉" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20241002_091248.webp" />
+            <img src="img/IMG_20241002_091248.jpg" alt="Million looking out of a black pet carrier" data-en="Million looking out of a black pet carrier" data-zh="方百万从黑色猫包里向外张望" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20240810_201048.webp" />
+            <img src="img/IMG_20240810_201048.jpg" alt="Million gazing up beside a blue tabletop" data-en="Million gazing up beside a blue tabletop" data-zh="方百万在蓝色桌边抬头张望" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20240601_160746.webp" />
+            <img src="img/IMG_20240601_160746.jpg" alt="Two kittens sitting side by side at the window" data-en="Two kittens sitting side by side at the window" data-zh="两只小猫并排坐着看向窗外" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20240601_160210.webp" />
+            <img src="img/IMG_20240601_160210.jpg" alt="A tabby kitten perched on a pink cushion" data-en="A tabby kitten perched on a pink cushion" data-zh="小狸花猫蹲在粉色靠垫上" loading="lazy" decoding="async" />
+          </picture>
+          <picture class="gallery-item">
+            <source type="image/webp" srcset="preview/IMG_20240317_110610_2.webp" />
+            <img src="img/IMG_20240317_110610_2.jpg" alt="Close-up of Million’s blue eye" data-en="Close-up of Million’s blue eye" data-zh="方百万的蓝眼睛特写" loading="lazy" decoding="async" />
+          </picture>
         </div>
       </section>
     </main>
